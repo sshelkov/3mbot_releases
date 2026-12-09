@@ -1,5 +1,5 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "download_url": "https://github.com/sshelkov/3mbot_releases/raw/main/releases/Spread_Linux",
-  "changelog": "Уникальный orderLinkId в BybitLinearExecutor, перехват ошибки 110072, строгий reduceOnly=True, жесткий стоп бота при сбое хеджа, полная изоляция тиков и пунктирных линий стакана по вкладкам"
+  "changelog": "Защита от обнуления позиций при сбоях get_positions, устранение гонки двойного закрытия (_execute_spread_order vs panic_close), точный расчёт PnL и цен в БД, фильтр ложного лога Спайк отсеян"
 }
