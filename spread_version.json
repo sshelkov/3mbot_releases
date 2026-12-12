@@ -1,5 +1,5 @@
 {
-  "version": "1.0.27",
+  "version": "1.0.28",
   "download_url": "https://github.com/sshelkov/3mbot_releases/raw/main/releases/Spread_Linux",
-  "changelog": "Защита от обнуления позиций при сбоях get_positions, устранение гонки двойного закрытия (_execute_spread_order vs panic_close), точный расчёт PnL и цен в БД, фильтр ложного лога Спайк отсеян"
+  "changelog": "Выравнивание дробного шага лота (Decimal/LCM) для сетки и спред-ордеров (фикс Binance -1111 для OPENAIUSDT и др.), синхронизация filled_qty в GridStateMachine, 30-мин кэш и параллельная загрузка правил бирж, зеркалирование торговых логов в journalctl, отключение reloader/WatchFiles в Nuitka-бинарнике"
 }
