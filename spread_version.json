@@ -1,5 +1,5 @@
 {
-  "version": "1.0.28",
+  "version": "1.0.29",
   "download_url": "https://github.com/sshelkov/3mbot_releases/raw/main/releases/Spread_Linux",
-  "changelog": "Выравнивание дробного шага лота (Decimal/LCM) для сетки и спред-ордеров (фикс Binance -1111 для OPENAIUSDT и др.), синхронизация filled_qty в GridStateMachine, 30-мин кэш и параллельная загрузка правил бирж, зеркалирование торговых логов в journalctl, отключение reloader/WatchFiles в Nuitka-бинарнике"
+  "changelog": "Конвертация монет↔контрактов OKX SWAP по ctVal (place_order, get_positions, get_instrument_rules), проверка sCode и get_order_fill_info на OKX, 30-мин кэш правил OKX/Bybit, фикс шага/точности 1e-5 и LCM в exchange_executors"
 }
