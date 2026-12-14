@@ -1,5 +1,5 @@
 {
-  "version": "1.0.29",
+  "version": "1.0.30",
   "download_url": "https://github.com/sshelkov/3mbot_releases/raw/main/releases/Spread_Linux",
-  "changelog": "Конвертация монет↔контрактов OKX SWAP по ctVal (place_order, get_positions, get_instrument_rules), проверка sCode и get_order_fill_info на OKX, 30-мин кэш правил OKX/Bybit, фикс шага/точности 1e-5 и LCM в exchange_executors"
+  "changelog": "Математика арбитража фандинга: выбор целевой выплаты и учёт 1h/8h интервалов и промежуточных списаний, истинный безубыток Фазы 2 (S_entry + F_net - Fees), ограничение Фазы 1 безубытком, точный S_entry по fill-ценам, аварийный выход до отрицательного списания и исправление UI"
 }
