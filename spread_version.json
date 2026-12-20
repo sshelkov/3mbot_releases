@@ -1,5 +1,5 @@
 {
-  "version": "1.0.33",
+  "version": "1.0.35",
   "download_url": "https://github.com/sshelkov/3mbot_releases/raw/main/releases/Spread_Linux",
-  "changelog": "Единый расчёт объёма позиции на 1 биржу (без умножения на плечо и деления на 2) для гибридной торговли, спред-ордеров, сетки и фандинга; проверка маржи по плечу и авто-установка плеча set_leverage на Binance/Bybit/Gate/OKX/BingX перед ордером"
+  "changelog": "Скринер и селектор Short ограничены направлением Long Spot → Short Futures: обратные связки (когда спот дороже фьючерса) больше не показываются; сохранены все 6 спот-рынков (Binance, Bybit, Gate, OKX, LBank, BingX)"
 }
